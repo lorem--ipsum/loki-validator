@@ -1,0 +1,18 @@
+node_modules
+dist
+dist-ssr
+
+# Rust
+src-tauri/target
+src-tauri/gen/schemas
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode
+.idea
+*.sw?
