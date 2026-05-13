@@ -4,6 +4,12 @@ A macOS desktop app for reviewing [Loki](https://loki.js.org/) visual regression
 
 Drop a folder containing `reference/`, `current/`, and `difference/` subfolders onto the app — either onto the dock icon or directly onto the window — and review each diff in a side-by-side three-up view.
 
+<img width="1402" height="901" alt="SCR-20260513-hamt-2" src="https://github.com/user-attachments/assets/67caa636-5c42-45df-a17a-56901516ab3b" />
+
+
+
+https://www.loom.com/share/a55836cdc23f4addb895a9d6e35bb57f
+
 ## Features
 
 - **Validate view** — Master | Difference | Pull Request panels with a sidebar listing all changed snapshots. Approve or skip each one.
